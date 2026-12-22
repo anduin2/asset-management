@@ -72,10 +72,10 @@ td.ak{width:12%;color:#333}
 <header class="top">
   <div>
     <h1>热门交易标的矩阵 <span class="dot">·</span> 交易台日报</h1>
-    <div class="sub" id="subline">数据源：3 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情</div>
+    <div class="sub" id="subline">数据源：4 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情</div>
   </div>
   <div class="datebox">
-    <div class="date"><span id="curdate">2026-12-18</span> <small id="curweek">Fri · 周五</small></div>
+    <div class="date"><span id="curdate">2026-12-22</span> <small id="curweek">Tue · 周二</small></div>
   </div>
 </header>
 
@@ -160,7 +160,8 @@ td.ak{width:12%;color:#333}
     <option value="2026-12-15">2026-12-15 周二</option>
     <option value="2026-12-16">2026-12-16 周三</option>
     <option value="2026-12-17">2026-12-17 周四</option>
-    <option value="2026-12-18" selected>2026-12-18 周五</option>
+    <option value="2026-12-18">2026-12-18 周五</option>
+    <option value="2026-12-22" selected>2026-12-22 周二</option>
   </select>
 </div>
 
@@ -67387,7 +67388,7 @@ td.ak{width:12%;color:#333}
 </section>
 </div>
 
-<div class="day active" id="day-2026-12-18">
+<div class="day" id="day-2026-12-18">
 <!-- ============ 利率 · 通胀预期 TIPS 与盈亏平衡（BMO TIPS/ZCIS EOD） ============ -->
 <section>
   <div class="sec-head"><h2>利率 · 通胀预期 TIPS 与盈亏平衡（BMO TIPS/ZCIS EOD）</h2><span class="n">5 行</span><span class="src">01_BMO_FWBMOTIPSZCISENDOFDAYCOMMENTARY.txt</span></div>
@@ -67755,12 +67756,1180 @@ td.ak{width:12%;color:#333}
 </section>
 </div>
 
+<div class="day active" id="day-2026-12-22">
+<!-- ============ 利率 · 美国 UST（GS Asia Macro Recap） ============ -->
+<section>
+  <div class="sec-head"><h2>利率 · 美国 UST（GS Asia Macro Recap）</h2><span class="n">3 行</span><span class="src">00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">美国国债 UST · 全曲线 <b>-4~5bp</b>、10y 盘中触 <b>5.03%</b><span class="bond">UST 曲线 · 10y 高 5.03%</span><span class="istag">能源价格上涨推动卖盘</span></td>
+        <td class="lv">UST 全曲线走弱 4-5bp；10y 收益率盘中一度上行 5bp 至 5.03%</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">波斯湾航运/能源设施袭击升级推高能源价格</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">能源驱动下的曲线抛售开局</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报 UST 本周开局全曲线走弱约 4-5bp，能源价格因波斯湾航运与能源设施袭击升级而上涨；美国 10 年期收益率盘中最高上行 5bp 至 5.03%。</div>
+        <div class="row"><span class="b">观点</span>能源价格与地缘风险是本轮 UST 卖盘的主要推手。</div>
+        <div class="row"><span class="b">情绪底色</span>偏空</div>
+        <div class="ev"><i>原文证据</i> "USTs – UST’s sold off ~4-5bps across the curve to start the week as energy prices rose on escalating attacks on shipping and energy infrastructure around the Persian Gulf."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">UST 前端与 belly 利差 · NY 时段 <b>HF 卖出</b><span class="bond">front end & belly spreads</span><span class="istag">流动性规则改革推迟消息</span></td>
+        <td class="lv">NY 时段对冲基金卖出前端与 belly 利差</td>
+        <td class="fl"><b>HF</b> 卖出 front end 与 belly spreads</td>
+        <td class="rv">——</td>
+        <td class="cr">流动性规则改革推迟（liquidity rule reform delay）</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">HF 在规则消息下减仓前端/腹部</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报纽约交易时段注意到有对冲基金在流动性规则改革延期的消息下卖出前端与 belly 利差。</div>
+        <div class="row"><span class="b">观点</span>前端与 belly 的卖压与规则改革延期消息直接相关。</div>
+        <div class="row"><span class="b">情绪底色</span>偏空</div>
+        <div class="ev"><i>原文证据</i> "NY trading notes there was HF selling of front end and belly spreads on news of liquidity rule reform delay."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">UST 数据与拍卖前瞻 · 周二 <b>$13bln 20yr</b><span class="bond">周二数据 · $13bln 20yr 拍卖</span><span class="istag">数据与 20y 拍卖</span></td>
+        <td class="lv">周二关注 Philly Fed 非制造业、美国消费者信心与 $13bln 20yr 拍卖</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">Philly Fed 非制造业、消费者信心、20 年期拍卖</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">关注周二数据与 20 年期拍卖</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报后续数据包括 Philly Fed 非制造业、美国消费者信心以及周二的 130 亿美元 20 年期拍卖。</div>
+        <div class="row"><span class="b">观点</span>数据与长端拍卖是本周利率的重要事件。</div>
+        <div class="row"><span class="b">情绪底色</span>两向</div>
+        <div class="ev"><i>原文证据</i> "Data ahead include Philly Fed non-manufacturing, US consumer confidence and $13bln 20yr auction on Tuesday."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+<!-- ============ 利率 · 欧元区（Bund / BTP / OAT） ============ -->
+<section>
+  <div class="sec-head"><h2>利率 · 欧元区（Bund / BTP / OAT）</h2><span class="n">3 行</span><span class="src">00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">德国 Bund · 跟随 UST <b>便宜 2bp</b><span class="bond">Bunds <b>2bps cheaper</b></span><span class="istag">duration 跟随 UST 下行</span></td>
+        <td class="lv">欧洲久期跟随 UST 走低，Bunds 便宜 2bp</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">跟随 UST 抛售</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">Bund 跟随 UST 走低 2bp</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报欧洲久期跟随 UST 下行，Bunds 便宜 2bp。</div>
+        <div class="row"><span class="b">观点</span>欧元区核心久期跟随美债走势。</div>
+        <div class="row"><span class="b">情绪底色</span>偏空</div>
+        <div class="ev"><i>原文证据</i> "Bunds – In Europe, duration followed USTs lower, leaving bunds 2bps cheaper."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">意大利 BTP · 跑输 <b>1bp</b><span class="bond">BTPs 跑输 1bp</span><span class="istag">periphery 小幅跑输</span></td>
+        <td class="lv">BTPs 较 Bund 走势跑输 1bp</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">跟随 UST 抛售、periphery 跑输</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">BTP 跑输核心欧元区 1bp</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报 BTPs 较此次走势跑输 1bp。</div>
+        <div class="row"><span class="b">观点</span>外围国债在美债驱动的抛售中小幅跑输。</div>
+        <div class="row"><span class="b">情绪底色</span>偏空</div>
+        <div class="ev"><i>原文证据</i> "BTPs and Oats underperformed the move by 1bp and 2bps respectively."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">法国 OAT · 跑输 <b>2bp</b><span class="bond">OATs 跑输 2bp</span><span class="istag">periphery 跑输更明显</span></td>
+        <td class="lv">OATs 较核心走势跑输 2bp</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">跟随 UST 抛售，OAT 跑输 2bp</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">OAT 跑输 2bp、弱于 BTP</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报 OATs 较此次走势跑输 2bp。</div>
+        <div class="row"><span class="b">观点</span>OAT 在外围中表现更弱。</div>
+        <div class="row"><span class="b">情绪底色</span>偏空</div>
+        <div class="ev"><i>原文证据</i> "BTPs and Oats underperformed the move by 1bp and 2bps respectively."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+<!-- ============ 利率 · 英国 Gilt 与 BoE（GS Asia Macro Recap） ============ -->
+<section>
+  <div class="sec-head"><h2>利率 · 英国 Gilt 与 BoE（GS Asia Macro Recap）</h2><span class="n">4 行</span><span class="src">00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">英国 Gilt · <b>bear steepening</b>、尾盘收窄跌幅<span class="bond">Gilts · bear steepened</span><span class="istag">tracking Bunds</span></td>
+        <td class="lv">Gilts 跟随 Bunds bear steepening，尾盘收窄跌幅</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">跟随 Bund 走势</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">Gilt 熊陡后尾盘回升</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报 Gilts 跟随 Bund 走势 bear steepened，但尾盘收窄跌幅。</div>
+        <div class="row"><span class="b">观点</span>英国利率跟随欧洲核心久期。</div>
+        <div class="row"><span class="b">情绪底色</span>偏空</div>
+        <div class="ev"><i>原文证据</i> "Gilts – Gilts bear steepened tracking movements in Bunds, although pared losses into the close."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">英国 12 月 CBI 零售销售 · <b>-16</b> vs 11 月 <b>+9</b><span class="bond">UK Dec CBI distributive sales -16</span><span class="istag">vs +9 in Nov</span></td>
+        <td class="lv">12 月 CBI 分销销售量降至 -16（11 月 +9）；总分销销量 -20（11 月 -14）</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">零售数据走弱</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">零售销售数据明显转弱</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报英国 12 月 CBI 分销销售量降至 -16（11 月为 +9）；总分销销售量 12 月为 -20（11 月为 -14）。</div>
+        <div class="row"><span class="b">观点</span>英国消费者需求指标走弱。</div>
+        <div class="row"><span class="b">情绪底色</span>偏空</div>
+        <div class="ev"><i>原文证据</i> "UK Dec CBI distributive volume of sales fell to -16 vs +9 in Nov; total distribution volume of sales at -20 in Dec vs -14 in Nov."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">英国 BoE 预期 · 市场低估 <b>Bank Rate 已见顶</b>、倾向收 Jun-27 OIS<span class="bond">Jun-27 MPC OIS · favour receiving</span><span class="istag">last hike 或于 2 月、市场低估已见顶</span></td>
+        <td class="lv">BoE 意外后市场预期最后一次加息在 2 月；GS 认为市场低估 Bank Rate 已在峰值</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">favour receiving Jun-27 MPC OIS</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">倾向收取 Jun-27 MPC OIS 利率</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报在 BoE 的意外之后，市场目前预期最后一次加息将在 2 月到来，但 GS 认为市场低估了 Bank Rate 已经处于峰值的可能性，因此倾向 receiving Jun-27 MPC OIS。</div>
+        <div class="row"><span class="b">观点</span>加息终点临近，收取 Jun-27 MPC OIS 是表达该观点的工具。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "Following the BoE’s surprise they now expect the last hike to come in February, but think that the market underprices the potential that Bank Rate is already at the peak and so favour receiving Jun-27 MPC OIS"<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">英国数据与 Gilt 供给 · 周二 <b>Q3 GDP / PSNB</b>、本周无供给<span class="bond">UK Q3 GDP & PSNB · 周二；No Gilt supply</span><span class="istag">数据周二公布、本周无 Gilt 供给</span></td>
+        <td class="lv">关注周二 Q3 GDP 与 PSNB；本周没有 Gilt 供给</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">数据与无供给（技术面友好）</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">本周无 Gilt 供给、周二看数据</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报英国三季度 GDP 与 PSNB 数据将于周二公布，且本周没有 Gilt 供给。</div>
+        <div class="row"><span class="b">观点</span>无新增供给对 Gilt 偏友好，焦点在周二数据。</div>
+        <div class="row"><span class="b">情绪底色</span>两向</div>
+        <div class="ev"><i>原文证据</i> "UK Q3 GDP and PSNB data due Tuesday. No Gilt supply this week."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+<!-- ============ 利率 · 日本 JGB（GS Asia Macro Recap） ============ -->
+<section>
+  <div class="sec-head"><h2>利率 · 日本 JGB（GS Asia Macro Recap）</h2><span class="n">2 行</span><span class="src">00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">日本 JGB 10y 及以下 · BOJ 后空头回补、午后转弱<span class="bond">JGB 10y & shorter</span><span class="istag">BOJ 会议后短覆盖</span></td>
+        <td class="lv">10y 及以下期限出现空头回补、该段上涨；午后跟随超长端走弱</td>
+        <td class="fl">空头回补（short covering）</td>
+        <td class="rv">——</td>
+        <td class="cr">BOJ 会议后市场参与度消失</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">短端先涨后跟随超长端走弱</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报 JGB 开局清淡，BOJ 会议后市场参与度消失，10y 及以下期限逐渐出现空头回补、该段上涨；午后超长端疲软传导至 10y 及以下，曲线最终 bear-steepening。</div>
+        <div class="row"><span class="b">观点</span>短端空头回补的涨幅在午后全部回吐。</div>
+        <div class="row"><span class="b">情绪底色</span>两向</div>
+        <div class="ev"><i>原文证据</i> "short covering gradually came into tenors of 10yr and shorter and that part of the curve rallied"<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">日本 JGB 25y+ 超长端 · 明日 <b>11yr+ 流动性拍卖</b>前卖压<span class="bond">JGB 25yr+ · 明日 11yr+ liquidity tap auction</span><span class="istag">real money 逢低买入 vs 卖压更强</span></td>
+        <td class="lv">25y+ 超长端在明日 11yr+ 流动性 tap 拍卖前出现零散卖压并走弱</td>
+        <td class="fl">real money 主导的 dip-buying 亦出现，但卖压更强</td>
+        <td class="rv">——</td>
+        <td class="cr">明日 11yr+ 流动性 tap auction</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">超长端卖压暂时占上风</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报明日 11yr+ 流动性 tap 拍卖前，25y+ 区间出现零散卖盘、该板块走弱；抛售过程中也有 real money 账户主导的逢低买入，但目前卖压更强，曲线最终 bear-steepening。</div>
+        <div class="row"><span class="b">观点</span>拍卖前供给担忧盖过 real money 逢低买盘。</div>
+        <div class="row"><span class="b">情绪底色</span>偏空</div>
+        <div class="ev"><i>原文证据</i> "while scattered selling was seen in the 25yr+ zone ahead of tomorrow's 11yr+ liquidity tap auction and the sector sold off, so the curve twist-steepened."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+<!-- ============ 利率与跨资产 · 澳洲 ACGB / SPI / 资源出口（GS） ============ -->
+<section>
+  <div class="sec-head"><h2>利率与跨资产 · 澳洲 ACGB / SPI / 资源出口（GS）</h2><span class="n">3 行</span><span class="src">00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">澳洲 ACGB · 回吐周一日间跌幅、隔夜 <b>YMs -2bp / XMs -2.5bp</b><span class="bond">ACGB · YMs -2bp / XMs -2.5bp</span><span class="istag">回吐周一跌幅、隔夜偏软</span></td>
+        <td class="lv">澳债回吐周一日间跌幅，隔夜在美债走弱压力下偏软；YMs -2bp、XMs -2.5bp</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">美债收益率上行拖累</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">澳洲利率回吐周一弱势</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报澳债回吐周一日间跌幅，隔夜在美债走弱压力下偏软，YMs -2bp、XMs -2.5bp。</div>
+        <div class="row"><span class="b">观点</span>澳债跟随美债走弱。</div>
+        <div class="row"><span class="b">情绪底色</span>偏空</div>
+        <div class="ev"><i>原文证据</i> "AUD – Aussie duration unwound Monday's day session weakness, trading softer in the overnight session on the headwinds of weaker USTs. YMs -2bps and XMs -2.5bps."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">澳洲 SPI · 收涨 <b>+0.26%</b><span class="bond">SPI +0.26%</span><span class="istag">股指收高</span></td>
+        <td class="lv">SPI 收涨 0.26%</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">——</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">股市收高</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报 SPI 收涨 0.26%。</div>
+        <div class="row"><span class="b">观点</span>澳洲股市收高。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "SPI closed higher, +0.26%."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">澳洲 LNG 与资源出口预测 · LNG 金额 <b>+37%</b> 至近 A$76bn<span class="bond">LNG shipments +37% to ~A$76bn (Jul26-Jun27)</span><span class="istag">资源与能源季报预测</span></td>
+        <td class="lv">2026 年 7 月至 2027 年 6 月 LNG 出口金额预计增长 37% 至近 760 亿澳元（490 亿美元）</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">铁矿石 A$103bn、黄金 A$67bn 同期预测（政府 Resources and Energy Quarterly 报告）</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">LNG 出口金额预计跳增 37%</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 援引政府周一发布的 Resources and Energy Quarterly 报告：2026 年 7 月至 2027 年 6 月 LNG 出口金额预计增长 37% 至近 760 亿澳元（490 亿美元）；同期铁矿石与黄金出口预测分别为 1,030 亿澳元与 670 亿澳元。</div>
+        <div class="row"><span class="b">观点</span>LNG 出口金额有望显著增长。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "The value of LNG shipments is slated to jump 37% to nearly A$76 billion ($49 billion) between July 2026 and June 2027, according to the government’s Resources and Energy Quarterly report on Monday."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+<!-- ============ 跨资产 · 美股与 AI 交易（GS Asia Macro Recap） ============ -->
+<section>
+  <div class="sec-head"><h2>跨资产 · 美股与 AI 交易（GS Asia Macro Recap）</h2><span class="n">5 行</span><span class="src">00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">美股指数 SPX / NDX / RTY · 收涨、<b>10/11 板块收绿</b><span class="bond">SPX +66bps → 7349 / NDX +26bps → 27897 / RTY +32bps → 2695</span><span class="istag">10 of 11 sectors green</span></td>
+        <td class="lv">SPX +66bps 至 7349、NDX +26bps 至 27897、RTY +32bps 至 2695；成交清淡</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">市场广度强（10/11 板块收涨）</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">美股周一收高、广度强劲</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报美股周一小幅收高、成交与成交量清淡：SPX +66bps 至 7349、NDX +26bps 至 27897、RTY +32bps 至 2695；11 个板块中 10 个收涨。</div>
+        <div class="row"><span class="b">观点</span>市场广度强劲，但成交清淡。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "US equities finished Monday higher on lighter activity and volume: SPX +66bps to 7349, NDX +26bps to 27897, and RTY +32bps to 2695."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">领涨板块 · Communication Services <b>+194bps</b> / Consumer Discretionary <b>+59bps</b><span class="bond">Communication Services +194bps → Consumer Discretionary +59bps</span><span class="istag">领涨板块</span></td>
+        <td class="lv">Communication Services +194bps 领涨；Consumer Discretionary +59bps 亦获买盘</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">——</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">通信服务领涨、可选消费获买盘</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报 Communication Services +194bps 领涨板块，Consumer Discretionary +59bps 也获得买盘。</div>
+        <div class="row"><span class="b">观点</span>两个板块是当日主要领涨方向。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "Communication Services +194bps led sector outperformance, while Consumer Discretionary +59bps also caught a bid."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">领跌板块 · Consumer Staples <b>-85bps</b> / GS 零售篮子 GSXURFAV <b>-46bps</b><span class="bond">Consumer Staples -85bps → GS Retail Favorites (GSXURFAV) -46bps</span><span class="istag">领跌板块</span></td>
+        <td class="lv">Consumer Staples -85bps 领跌，GS Retail Favorites 篮子 GSXURFAV -46bps</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">——</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">必需消费领跌、零售篮子走弱</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报 Consumer Staples -85bps 领跌，GS Retail Favorites 篮子（GSXURFAV）同步走弱 46bps。</div>
+        <div class="row"><span class="b">观点</span>必需消费与零售篮子表现最弱。</div>
+        <div class="row"><span class="b">情绪底色</span>偏空</div>
+        <div class="ev"><i>原文证据</i> "Meanwhile, Consumer Staples -85bps led sector underperformers, alongside weakness in the GS Retail Favorites basket, (GSXURFAV -46bps)."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">AI 交易 · semis / memory / neoclouds <b>全线收低</b><span class="bond">AI trade · semis / memory / neoclouds</span><span class="istag">AI 交易全线收低</span></td>
+        <td class="lv">AI 交易在半导体、存储与 neoclouds 板块全线收低</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">——</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">AI 相关链条全面走弱</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报 AI 交易在半导体、存储与 neoclouds 板块全线收低。</div>
+        <div class="row"><span class="b">观点</span>AI 主题整体承压。</div>
+        <div class="row"><span class="b">情绪底色</span>偏空</div>
+        <div class="ev"><i>原文证据</i> "The AI trade finished lower across semis, memory, and neoclouds,"<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">ANT · <b>-4.24%</b>、纳入纳斯达克 100 后承压<span class="bond">ANT <b>-4.24%</b> · Nasdaq 100 新纳入</span><span class="istag">Claude 训练限制争议</span></td>
+        <td class="lv">ANT 今日开盘前纳入纳斯达克 100，收跌 4.24%；并受限制 Claude 训练 AI 模型决定的批评进一步施压</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">纳入纳斯达克 100（开盘前生效）；关于限制 Claude 训练 AI 模型的批评</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">指数纳入未能托住股价</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报 ANT 在今日开盘前进入纳斯达克 100 之后仍收跌 4.24%，并因限制 Claude 训练 AI 模型的决定招致批评而进一步承压。</div>
+        <div class="row"><span class="b">观点</span>指数纳入利好被监管/舆论批评盖过。</div>
+        <div class="row"><span class="b">情绪底色</span>偏空</div>
+        <div class="ev"><i>原文证据</i> "while ANT finished -4.24% after entering the Nasdaq 100 before today's open, further pressured by criticism over its decision to restrict Claude's ability to train AI models."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+<!-- ============ 跨资产 · 欧洲股市与汽车（GS Asia Macro Recap） ============ -->
+<section>
+  <div class="sec-head"><h2>跨资产 · 欧洲股市与汽车（GS Asia Macro Recap）</h2><span class="n">3 行</span><span class="src">00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">欧洲股指 · Stoxx 600 <b>+0.5%</b>（三连涨）/ DAX +1.3% / CAC +0.8%<span class="bond">Stoxx 600 +0.5% (3rd straight) / DAX +1.3% / CAC +0.8%</span><span class="istag">连续第三个交易日上涨</span></td>
+        <td class="lv">Stoxx 600 +0.5%，为连续第三个交易日上涨；DAX +1.3%、CAC +0.8%</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">——</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">欧洲股市连续第三日收涨</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报欧洲股市上涨：Stoxx 600 +0.5%（连续第三个交易日上涨）、DAX +1.3%、CAC +0.8%。</div>
+        <div class="row"><span class="b">观点</span>欧洲主要股指普遍收高。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "Equities advanced; Stoxx 600 +0.5%, marking the third consecutive session of gains. Dax +1.3%, and CAC +0.8%."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">中国品牌欧洲汽车份额 · 11 月近 <b>14%</b>、历史第二高<span class="bond">Chinese brands ~14% of Europe car market (Nov)</span><span class="istag">新车注册 160,311 辆、同比翻倍多</span></td>
+        <td class="lv">11 月中国品牌在欧洲汽车市场份额近 14%（历史第二高），注册量同比翻倍多至 160,311 辆，略低于 9 月峰值 14.5%</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">欧盟新进口限制生效前混动车型需求强劲</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">中国品牌欧洲份额接近历史高位</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报 11 月中国品牌取得有记录以来第二高的欧洲汽车市场份额，受益于欧盟新进口限制生效前的混动车强劲需求；中国品牌车辆注册量同比翻倍多至 160,311 辆，占欧洲市场近 14%（Dataforce 数据），仅略低于 9 月峰值 14.5%。</div>
+        <div class="row"><span class="b">观点</span>混动需求与政策窗口推动份额冲高。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "Elsewhere, Chinese brands took their second-highest share of Europe’s car market on record in November, helped by strong demand for hybrids before new European Union import restrictions took effect. Registrations of Chinese-branded vehicles more than doubled from a year earlier to 160,311, giving them almost 14% of the European market, according to research firm Dataforce."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">英国/欧盟 EV 关税 · <b>第二次推迟</b>至 2028 年底<span class="bond">UK-EU post-Brexit EV tariffs postponed (2nd time)</span><span class="istag">零关税至少延续至 2028 年底</span></td>
+        <td class="lv">英国与欧盟同意第二次推迟脱欧后电动车关税，符合资格的 EV 与电池在英欧间贸易至少至 2028 年底享零关税</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">英国政府周一宣布延期</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">车企压力获缓解</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报英国与欧盟同意第二次推迟脱欧后的电动车关税，为地区承压车企提供缓解；英国政府周一表示，该延期将使英欧之间符合资格的 EV 与电池贸易至少到 2028 年底仍享受零关税。</div>
+        <div class="row"><span class="b">观点</span>关税延期减轻欧洲车企成本压力。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "The UK and EU agreed to postpone post-Brexit tariffs on electric vehicles for a second time, providing relief to the region’s under-pressure carmakers. The delay will allow qualifying EV and batteries traded between Britain and the EU to benefit from zero tariffs until at least the end of 2028, the UK government said on Monday."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+<!-- ============ 跨资产 · 美元与 G10（USD / EUR） ============ -->
+<section>
+  <div class="sec-head"><h2>跨资产 · 美元与 G10（USD / EUR）</h2><span class="n">2 行</span><span class="src">00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">美元 Dollar · 收盘前对多数 G10 <b>走软</b><span class="bond">Dollar softer across most of G10 into the close</span><span class="istag">美股上涨抑制避险需求</span></td>
+        <td class="lv">美元在收盘前对多数 G10 货币走软</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">美国股市攀升抑制避险需求</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">避险需求下降令美元回吐</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报美元在收盘前对多数 G10 货币走软，因美国股市上涨抑制了避险需求。</div>
+        <div class="row"><span class="b">观点</span>风险偏好回升削弱美元避险买盘。</div>
+        <div class="row"><span class="b">情绪底色</span>偏空</div>
+        <div class="ev"><i>原文证据</i> "FX – The Dollar traded softer across most of G10 into the close, as climbing US equities curbed haven demand."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">欧元 EUR · <b>+30bp</b>、自 21 个月低点反弹<span class="bond">EUR +30bps vs USD · EURUSD 高 1.0718 → 1.0697</span><span class="istag">自 21 个月低点反弹</span></td>
+        <td class="lv">EUR +30bps，兑美元自 21 个月低点反弹；EURUSD 早盘见高 1.0718 后回落至 1.0697</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">——</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">EUR 反弹但回吐部分涨幅</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报 EUR（+30bps）自 21 个月低点反弹，EURUSD 早盘一度触及 1.0718，随后回落至 1.0697。</div>
+        <div class="row"><span class="b">观点</span>欧元反弹幅度有限、尾盘回吐。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "EUR (+30bps) bounced off its 21-month low, with EURUSD peaking at 1.0718 in the morning before fading to 1.0697."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+<!-- ============ 跨资产 · G10 领先（AUD / SEK / CHF） ============ -->
+<section>
+  <div class="sec-head"><h2>跨资产 · G10 领先（AUD / SEK / CHF）</h2><span class="n">3 行</span><span class="src">00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">澳元 AUD · <b>+45bp</b>、领涨 G10<span class="bond">AUD +45bps vs USD · G10 领涨</span><span class="istag">G10 最大涨幅</span></td>
+        <td class="lv">AUD 兑美元 +45bps，领涨 G10</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">美元走软 + 股市上涨</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">澳元领涨 G10</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报 AUD（+45bps vs USD）领涨 G10，其后为 SEK（+40bps）与 CHF（+35bps）。</div>
+        <div class="row"><span class="b">观点</span>风险情绪回升与美元走软共同支撑澳元。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "AUD (+45bps vs USD) led G10, followed by SEK (+40bps) and CHF (+35bps)."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">瑞典克朗 SEK · <b>+40bp</b>、G10 次席<span class="bond">SEK +40bps vs USD</span><span class="istag">G10 第二强</span></td>
+        <td class="lv">SEK 兑美元 +40bps，跟随 AUD 之后</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">美元走软</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">SEK 走强 40bp</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报 SEK（+40bps）紧随 AUD 之后。</div>
+        <div class="row"><span class="b">观点</span>瑞典克朗对美元走强。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "followed by SEK (+40bps) and CHF (+35bps)."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">瑞士法郎 CHF · <b>+35bp</b>、G10 第三<span class="bond">CHF +35bps vs USD</span><span class="istag">G10 第三强</span></td>
+        <td class="lv">CHF 兑美元 +35bps</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">美元走软</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">CHF 走强 35bp</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报 CHF（+35bps）为 G10 第三强。</div>
+        <div class="row"><span class="b">观点</span>瑞士法郎对美元走强。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "followed by SEK (+40bps) and CHF (+35bps)."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+<!-- ============ 跨资产 · G10 其他（GBP / JPY / NOK / CAD） ============ -->
+<section>
+  <div class="sec-head"><h2>跨资产 · G10 其他（GBP / JPY / NOK / CAD）</h2><span class="n">4 行</span><span class="src">00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">英镑 GBP · <b>~flat</b>、NY 时段回吐至 -15bp<span class="bond">GBP ~flat · NY -15bps</span><span class="istag">落后 G10</span></td>
+        <td class="lv">GBP 全天基本持平，纽约时段回吐涨幅、收跌 15bps</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">——</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">英镑回吐、表现落后</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报 GBP（~flat）表现落后，纽约时段回吐涨幅至 -15bps。</div>
+        <div class="row"><span class="b">观点</span>英镑未能守住早盘涨幅。</div>
+        <div class="row"><span class="b">情绪底色</span>偏空</div>
+        <div class="ev"><i>原文证据</i> "GBP (~flat) and JPY (+5bps) lagged, with USDJPY holding around 161.6."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">日元 JPY · <b>+5bp</b>、USDJPY 围绕 <b>161.6</b>；NY 时段 -10bp<span class="bond">JPY +5bps · USDJPY ~161.6</span><span class="istag">NY 时段回吐 10bp</span></td>
+        <td class="lv">JPY +5bps、USDJPY 维持 161.6 附近；纽约时段回吐 10bps</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">美元兑日元高位盘整</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">日元小幅走强后回吐</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报 JPY（+5bps）落后，USDJPY 保持在 161.6 附近；纽约时段 JPY 回吐 10bps。</div>
+        <div class="row"><span class="b">观点</span>日元在 161.6 附近窄幅波动。</div>
+        <div class="row"><span class="b">情绪底色</span>两向</div>
+        <div class="ev"><i>原文证据</i> "GBP (~flat) and JPY (+5bps) lagged, with USDJPY holding around 161.6."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">挪威克朗 NOK · NY 时段 <b>-20bp</b><span class="bond">NOK -20bps · NY session</span><span class="istag">纽约时段走弱</span></td>
+        <td class="lv">NOK 纽约时段下跌 20bps</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">——</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">NOK 在 NY 时段领跌</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报纽约时段 NOK 回吐 20bps。</div>
+        <div class="row"><span class="b">观点</span>NOK 在纽约时段走弱。</div>
+        <div class="row"><span class="b">情绪底色</span>偏空</div>
+        <div class="ev"><i>原文证据</i> "During the NY session, NOK (-20bps), GBP (-15bps) and JPY (-10bps) gave back gains while CAD added a further +20bps, leaving G10 to close in a ~20bps range."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">加元 CAD · NY 时段再 <b>+20bp</b><span class="bond">CAD +20bps · NY session</span><span class="istag">纽约时段继续走强</span></td>
+        <td class="lv">CAD 纽约时段进一步上涨 20bps</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">——</td>
+        <td class="bk">GS（Asia Macro 交易台 · Ryan Soh）</td>
+        <td class="ak">CAD 延续涨势</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报纽约时段 CAD 进一步上涨 20bps，G10 最终在约 20bp 区间内收盘。</div>
+        <div class="row"><span class="b">观点</span>加元是 NY 时段中继续走强的货币。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "During the NY session, NOK (-20bps), GBP (-15bps) and JPY (-10bps) gave back gains while CAD added a further +20bps, leaving G10 to close in a ~20bps range."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+<!-- ============ 利率 · 通胀预期 TIPS（BMO TIPS/ZCIS EOD） ============ -->
+<section>
+  <div class="sec-head"><h2>利率 · 通胀预期 TIPS（BMO TIPS/ZCIS EOD）</h2><span class="n">4 行</span><span class="src">01_BMO_FWBMOTIPSZCISENDOFDAYCOMMENTARY.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">TIPS 5s · 领涨、收 <b>+1.5bp 以上 wider</b><span class="bond">TIPS 5s · closing over 1.5bps wider</span><span class="istag">5s leading the way up</span></td>
+        <td class="lv">TIPS 又一个尚可的交易日，5s 领涨、收于 +1.5bp 以上 wider；相对上周大幅跑赢后的表现或属 underperformance</td>
+        <td class="fl">——</td>
+        <td class="rv">上周 TIPS 自极低位反弹、大幅跑赢后，进一步走阔的节奏预计放缓</td>
+        <td class="cr">收益率上行若意味着更鹰派 Fed，对 TIPS 不一定有利</td>
+        <td class="bk">BMO（TIPS/ZCIS 交易台）</td>
+        <td class="ak">5s 领涨但幅度或属跑输</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>BMO 报 TIPS 表现尚可，5s 领涨、收盘走阔超过 1.5bp；该走阔可能相对上周大幅跑赢而言属 underperformance。由于此前上行速度很快，BMO 也预期进一步走阔的节奏将放缓；此外，更高的收益率若隐含更鹰派的 Fed，对 TIPS 未必有利。</div>
+        <div class="row"><span class="b">观点</span>5s 走阔更多是上周大涨后的回吐而非趋势反转。</div>
+        <div class="row"><span class="b">情绪底色</span>两向</div>
+        <div class="ev"><i>原文证据</i> "Another okay session for TIPS with 5s leading the way up, closing over 1.5bps. The move wider though was perhaps an underperformance, but that's after a lot of outperformance last week as TIPS rebounded from some very low levels."<span class="srcf">来源：01_BMO_FWBMOTIPSZCISENDOFDAYCOMMENTARY.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">5 年期 TIPS 续发 · 周三 <b>$24 bio</b><span class="bond">5yr TIPS re-opening · 周三 · $24 bio</span><span class="istag">setup 很轻、低位有买盘兴趣</span></td>
+        <td class="lv">周三 5 年期 TIPS 续发（$24 bio）</td>
+        <td class="fl">近端配置（setup）很轻，但近期低位似乎对 TIPS 有兴趣</td>
+        <td class="rv">——</td>
+        <td class="cr">周三 5 年期 TIPS 续发拍卖</td>
+        <td class="bk">BMO（TIPS/ZCIS 交易台）</td>
+        <td class="ak">关注周三 5 年期 TIPS 续发</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>BMO 报周三将进行 5 年期 TIPS 续发（240 亿美元）；近期 setup 一直很轻，但在近期这些低位似乎存在对 TIPS 的兴趣。</div>
+        <div class="row"><span class="b">观点</span>低位兴趣或支撑周三续发需求。</div>
+        <div class="row"><span class="b">情绪底色</span>两向</div>
+        <div class="ev"><i>原文证据</i> "Coming up on Wednesday is the 5yr TIPS re-opening ($24 bio). Setup has been really light, but there seems to be interest in TIPS at these levels of recent."<span class="srcf">来源：01_BMO_FWBMOTIPSZCISENDOFDAYCOMMENTARY.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">TIPS 日内资金流 · 早盘买盘较多、随后出现卖盘<span class="bond">TIPS flows · sporadic、早盘 buy → 后 sell</span><span class="istag">早盘买盘较多、随后卖盘</span></td>
+        <td class="lv">当日资金流零星，但早盘整体有较多买盘，随后出现一些卖盘</td>
+        <td class="fl">早盘买盘为主，随后转为部分卖盘</td>
+        <td class="rv">——</td>
+        <td class="cr">——</td>
+        <td class="bk">BMO（TIPS/ZCIS 交易台）</td>
+        <td class="ak">日内资金流先买后卖</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>BMO 报当日资金流零星，但早盘整体看到较多买盘，随后出现一些卖盘。</div>
+        <div class="row"><span class="b">观点</span>资金流方向在日内发生切换。</div>
+        <div class="row"><span class="b">情绪底色</span>两向</div>
+        <div class="ev"><i>原文证据</i> "Flows today were sporadic, but we did see a good amount of buying in general this morning, followed by some selling;"<span class="srcf">来源：01_BMO_FWBMOTIPSZCISENDOFDAYCOMMENTARY.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">10s 盈亏平衡 · 窄幅区间 <b>214.5-215.00</b><span class="bond">10s breakevens · 214.5-215.00</span><span class="istag">窄幅震荡</span></td>
+        <td class="lv">10 年期盈亏平衡在 214.5-215.00 的窄幅区间内交易</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">——</td>
+        <td class="bk">BMO（TIPS/ZCIS 交易台）</td>
+        <td class="ak">10s 盈亏平衡窄幅波动</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>BMO 报 10s 盈亏平衡在 214.5-215.00 的窄幅区间内交易。</div>
+        <div class="row"><span class="b">观点</span>盈亏平衡日内波动有限。</div>
+        <div class="row"><span class="b">情绪底色</span>两向</div>
+        <div class="ev"><i>原文证据</i> "breaks traded in a tight range of 214.5-215.00 in 10s."<span class="srcf">来源：01_BMO_FWBMOTIPSZCISENDOFDAYCOMMENTARY.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+<!-- ============ 信用 · 亚洲 HY 与 IG 基准（Barclays Asian Credit EOD） ============ -->
+<section>
+  <div class="sec-head"><h2>信用 · 亚洲 HY 与 IG 基准（Barclays Asian Credit EOD）</h2><span class="n">5 行</span><span class="src">02_Barclays_FWBarclaysAsianCreditTradingCommentaryEOD21stDece.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">亚洲 HY 基准 · <b>unchanged to +50c</b>、年末氛围渐浓<span class="bond">Asia HY benchmarks · unchanged to +50c</span><span class="istag">year-end mood setting in</span></td>
+        <td class="lv">亚洲 HY 基准整体不变至 +50c</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">年末氛围渐入（year-end mood）</td>
+        <td class="bk">Barclays（亚洲信用交易台 · EM：Anand Rajmani / Byron Yap / Irwin Jia）</td>
+        <td class="ak">HY 基准走稳至小升</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>Barclays 报亚洲 HY 基准整体不变至 +50c，年末氛围逐渐形成。</div>
+        <div class="row"><span class="b">观点</span>年末交投转淡。</div>
+        <div class="row"><span class="b">情绪底色</span>两向</div>
+        <div class="ev"><i>原文证据</i> "HY is generally unchanged to +50c on benchmarks, Macau outperforming while India and Indon are broadly quiet with year-end mood setting in."<span class="srcf">来源：02_Barclays_FWBarclaysAsianCreditTradingCommentaryEOD21stDece.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">澳门 Macau · HY <b>跑赢</b><span class="bond">Macau HY · outperforming</span><span class="istag">HY 中跑赢</span></td>
+        <td class="lv">澳门 HY 表现跑赢</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">年末氛围</td>
+        <td class="bk">Barclays（亚洲信用交易台 · EM：Anand Rajmani / Byron Yap / Irwin Jia）</td>
+        <td class="ak">澳门 HY 相对跑赢</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>Barclays 报亚洲 HY 中澳门（Macau）跑赢。</div>
+        <div class="row"><span class="b">观点</span>澳门是亚洲 HY 中相对强势的市场。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "HY is generally unchanged to +50c on benchmarks, Macau outperforming while India and Indon are broadly quiet with year-end mood setting in."<span class="srcf">来源：02_Barclays_FWBarclaysAsianCreditTradingCommentaryEOD21stDece.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">印度 India · HY <b>基本清淡</b><span class="bond">India HY · broadly quiet</span><span class="istag">年末氛围下交投清淡</span></td>
+        <td class="lv">印度 HY 整体安静</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">年末氛围渐入</td>
+        <td class="bk">Barclays（亚洲信用交易台 · EM：Anand Rajmani / Byron Yap / Irwin Jia）</td>
+        <td class="ak">印度 HY 清淡</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>Barclays 报印度（India）HY 整体清淡。</div>
+        <div class="row"><span class="b">观点</span>年末氛围下印度 HY 交易减少。</div>
+        <div class="row"><span class="b">情绪底色</span>两向</div>
+        <div class="ev"><i>原文证据</i> "HY is generally unchanged to +50c on benchmarks, Macau outperforming while India and Indon are broadly quiet with year-end mood setting in."<span class="srcf">来源：02_Barclays_FWBarclaysAsianCreditTradingCommentaryEOD21stDece.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">印尼 Indon · HY <b>基本清淡</b><span class="bond">Indon HY · broadly quiet</span><span class="istag">年末氛围下交投清淡</span></td>
+        <td class="lv">印尼 HY 整体安静</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">年末氛围渐入</td>
+        <td class="bk">Barclays（亚洲信用交易台 · EM：Anand Rajmani / Byron Yap / Irwin Jia）</td>
+        <td class="ak">印尼 HY 清淡</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>Barclays 报印尼（Indon）HY 整体清淡。</div>
+        <div class="row"><span class="b">观点</span>年末氛围下印尼 HY 交易减少。</div>
+        <div class="row"><span class="b">情绪底色</span>两向</div>
+        <div class="ev"><i>原文证据</i> "HY is generally unchanged to +50c on benchmarks, Macau outperforming while India and Indon are broadly quiet with year-end mood setting in."<span class="srcf">来源：02_Barclays_FWBarclaysAsianCreditTradingCommentaryEOD21stDece.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">亚洲 IG 基准 · <b>1-2bp tighter</b>、美股周五尾盘带来买盘<span class="bond">Asia IG benchmarks · 1-2bps tighter</span><span class="istag">美股周五尾盘强势 → better buying</span></td>
+        <td class="lv">亚洲 IG 基准利差收紧 1-2bps；美股周五尾盘的强势转为整体更好的买盘</td>
+        <td class="fl">整体 better buying</td>
+        <td class="rv">——</td>
+        <td class="cr">美股周五尾盘走强</td>
+        <td class="bk">Barclays（亚洲信用交易台 · EM：Anand Rajmani / Byron Yap / Irwin Jia）</td>
+        <td class="ak">IG 基准收紧 1-2bp</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>Barclays 报亚洲 IG 基准收紧 1-2bps，美股周五尾盘的强势转化为整体更好的买盘。</div>
+        <div class="row"><span class="b">观点</span>美股走强带动亚洲 IG 买盘。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "IG benchmarks are 1-2bps tighter with strength in the US late Friday translating to better buying overall."<span class="srcf">来源：02_Barclays_FWBarclaysAsianCreditTradingCommentaryEOD21stDece.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+<!-- ============ 信用 · 亚洲 IG 个券（ZHHFGR / IIFOIN，Barclays EM） ============ -->
+<section>
+  <div class="sec-head"><h2>信用 · 亚洲 IG 个券（ZHHFGR / IIFOIN，Barclays EM）</h2><span class="n">2 行</span><span class="src">02_Barclays_FWBarclaysAsianCreditTradingCommentaryEOD21stDece.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">ZHHFGR · <b>+1-2pts</b>、HKEX 停牌后 perps 买盘更好<span class="bond">ZHHFGR · 1-2pts higher</span><span class="istag">HKEX 停牌后 perps 获更好买盘</span></td>
+        <td class="lv">ZHHFGR 今日上涨 1-2 点，HKEX 停牌后 perps 出现更好的买盘</td>
+        <td class="fl">perps 买盘（HKEX 停牌后）</td>
+        <td class="rv">——</td>
+        <td class="cr">HKEX 停牌（suspension）</td>
+        <td class="bk">Barclays（亚洲信用交易台 · EM：Anand Rajmani / Byron Yap / Irwin Jia）</td>
+        <td class="ak">ZHHFGR 走强 1-2 点</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>Barclays 报 ZHHFGR 今日上涨 1-2 点，HKEX 停牌后 perps 出现更好的买盘。</div>
+        <div class="row"><span class="b">观点</span>停牌事件后永续债买盘改善。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "ZHHFGR 1-2pts higher today with better buying in perps post HKEX suspension."<span class="srcf">来源：02_Barclays_FWBarclaysAsianCreditTradingCommentaryEOD21stDece.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">IIFOIN · <b>~-2pts</b>、涉黄金贷款还款接受超额现金消息<span class="bond">IIFOIN bonds · fell ~2pts</span><span class="istag">黄金贷款还款接受现金超额消息</span></td>
+        <td class="lv">IIFOIN 债券在午后下跌约 2 点</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">消息称其被指以现金接受超过规定限额的黄金贷款还款</td>
+        <td class="bk">Barclays（亚洲信用交易台 · EM：Anand Rajmani / Byron Yap / Irwin Jia）</td>
+        <td class="ak">IIFOIN 消息面承压下跌 ~2 点</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>Barclays 报午后 IIFOIN 债券下跌约 2 点，此前有消息称其涉嫌接受现金形式的黄金贷款还款、金额超过规定限额。</div>
+        <div class="row"><span class="b">观点</span>消息面引发尾盘抛售。</div>
+        <div class="row"><span class="b">情绪底色</span>偏空</div>
+        <div class="ev"><i>原文证据</i> "In the second half of the day, IIFOIN bonds fell ~2pts on news of allegedly accepting gold loan repayments in cash amounts exceeding prescribed limits."<span class="srcf">来源：02_Barclays_FWBarclaysAsianCreditTradingCommentaryEOD21stDece.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+<!-- ============ 信用 · 东南亚与中国 IG（Barclays DM） ============ -->
+<section>
+  <div class="sec-head"><h2>信用 · 东南亚与中国 IG（Barclays DM）</h2><span class="n">1 行</span><span class="src">02_Barclays_FWBarclaysAsianCreditTradingCommentaryEOD21stDece.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">东南亚与中国 IG · corp <b>离场、利差不变</b><span class="bond">SEA/China IG corps · unch on spread</span><span class="istag">上周 better selling 后无买盘意愿</span></td>
+        <td class="lv">东南亚/中国 IG corp 离场观望，利差标记为 unch</td>
+        <td class="fl">——</td>
+        <td class="rv">上周全周 better selling 后，年末不愿增加低 beta 风险</td>
+        <td class="cr">年末低 beta 风险偏好缺失</td>
+        <td class="bk">Barclays（亚洲信用交易台 · DM：Ji Ran / Dylan Seah / Joshua Lau / Kohei Mano）</td>
+        <td class="ak">corp 端年末观望</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>Barclays 报东南亚/中国 IG corp 仍处于旁观状态，在上周全周 better selling 后利差标记为不变，年末几乎没有增加低 beta 风险的意愿。</div>
+        <div class="row"><span class="b">观点</span>年末资金不愿加低 beta 敞口。</div>
+        <div class="row"><span class="b">情绪底色</span>两向</div>
+        <div class="ev"><i>原文证据</i> "SEA/China IG: Corps remain sidelined and are marked unch on spread after better selling all of last week and very little appetite to add low beta risk into year end"<span class="srcf">来源：02_Barclays_FWBarclaysAsianCreditTradingCommentaryEOD21stDece.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+<!-- ============ 信用 · 澳新 Yankee 与韩国（Barclays DM） ============ -->
+<section>
+  <div class="sec-head"><h2>信用 · 澳新 Yankee 与韩国（Barclays DM）</h2><span class="n">1 行</span><span class="src">02_Barclays_FWBarclaysAsianCreditTradingCommentaryEOD21stDece.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">Aus Yankee 与韩国 · 利差 <b>unch to -2bp</b>、实际成交 -2~+5bp<span class="bond">Aus Yankees / Korea · unch to -2bps</span><span class="istag">Aus T2s 见 RM 小幅 better selling</span></td>
+        <td class="lv">利差整体标记为不变至 -2bps，实际成交价可能在 -2 至 +5 之间</td>
+        <td class="fl">Aus T2s 见 RM 小幅 better selling（vs 周五美盘更紧成交）</td>
+        <td class="rv">——</td>
+        <td class="cr">——</td>
+        <td class="bk">Barclays（亚洲信用交易台 · DM：Ji Ran / Dylan Seah / Joshua Lau / Kohei Mano）</td>
+        <td class="ak">澳洲 T2 与韩国利差走稳</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>Barclays 报 Aus Yankees/Korea 利差整体标记为不变至 -2bps，但实际成交可能在 -2 至 +5bps 之间，难以给出统一叙事；整体看到 Aus T2s 有 RM 小幅 better selling，对比周五美盘时段更紧的成交。</div>
+        <div class="row"><span class="b">观点</span>实际成交分化、缺乏统一方向。</div>
+        <div class="row"><span class="b">情绪底色</span>两向</div>
+        <div class="ev"><i>原文证据</i> "Aus Yankees/Korea: Spreads are generally marked unch to -2bps, but actual prints may vary anywhere between -2 to +5, hard to paint a cohesive story but overall seen slight better selling in Aus T2s from RM vs tighter prints from the US session on Friday."<span class="srcf">来源：02_Barclays_FWBarclaysAsianCreditTradingCommentaryEOD21stDece.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+<!-- ============ 信用 · 日本 IG（Barclays DM） ============ -->
+<section>
+  <div class="sec-head"><h2>信用 · 日本 IG（Barclays DM）</h2><span class="n">2 行</span><span class="src">02_Barclays_FWBarclaysAsianCreditTradingCommentaryEOD21stDece.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">日本银行 TLAC seniors（10y / 20y）· <b>1-3bp tighter</b><span class="bond">Japan bank TLAC seniors 10y & 20y</span><span class="istag">交易坚挺、利差 1-3bp 收紧</span></td>
+        <td class="lv">10 年与 20 年日本银行 TLAC seniors 交易坚挺、利差收紧 1-3bps</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">——</td>
+        <td class="bk">Barclays（亚洲信用交易台 · DM：Ji Ran / Dylan Seah / Joshua Lau / Kohei Mano）</td>
+        <td class="ak">日本 IG 基调仍建设性</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>Barclays 报日本 IG 交易非常清淡，但整体基调仍具建设性，10y 与 20y 银行 TLAC seniors 交易坚挺、利差收紧 1-3bps。</div>
+        <div class="row"><span class="b">观点</span>银行 TLAC 长久期是日本 IG 中的强势板块。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "Japan IG Corps/Fins: Very quiet session, but the overall tone remains constructive, with 10yr & 20yr bank TLAC seniors trading firmly and spreads 1-3bps tighter."<span class="srcf">来源：02_Barclays_FWBarclaysAsianCreditTradingCommentaryEOD21stDece.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">日本保险次级 / 银行 AT1 · offshore <b>双向流、偏买盘</b><span class="bond">Japan insurer subs / bank AT1s</span><span class="istag">offshore 双向流、液体券偏 better buying</span></td>
+        <td class="lv">保险次级债与银行 AT1 见离岸账户双向资金流，液体券略微偏向更好的买盘；价格不变至 +0.125pt</td>
+        <td class="fl">offshore 账户双向流（略偏买盘）</td>
+        <td class="rv">——</td>
+        <td class="cr">——</td>
+        <td class="bk">Barclays（亚洲信用交易台 · DM：Ji Ran / Dylan Seah / Joshua Lau / Kohei Mano）</td>
+        <td class="ak">次级与 AT1 双向、略偏买盘</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>Barclays 报日本保险次级债/银行 AT1 见离岸账户双向资金流，整体略偏向液体券的更好买盘；价格水平不变至上涨 0.125pt。</div>
+        <div class="row"><span class="b">观点</span>离岸资金流双向但略偏买盘。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "Insurer subs/bank AT1s saw two-way flows from offshore accounts, slightly skewed towards better buying in liquid lines. Levels are unch to 0.125pt higher."<span class="srcf">来源：02_Barclays_FWBarclaysAsianCreditTradingCommentaryEOD21stDece.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+<!-- ============ 信用 · 亚洲主权与 Frontier（Barclays SOVEREIGNS/CDS） ============ -->
+<section>
+  <div class="sec-head"><h2>信用 · 亚洲主权与 Frontier（Barclays SOVEREIGNS/CDS）</h2><span class="n">3 行</span><span class="src">02_Barclays_FWBarclaysAsianCreditTradingCommentaryEOD21stDece.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">亚洲主权 / 准主权 · 极清淡、利差 <b>1-2bp tighter</b><span class="bond">Asia Sovs / Quasi · spreads 1-2bp tighter</span><span class="istag">非常清淡、cash 价格大体不变</span></td>
+        <td class="lv">亚洲主权与准主权交易日非常清淡，现金价格大体不变，利差收紧 1-2bp</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">——</td>
+        <td class="bk">Barclays（主权/CDS 交易台 · Anand Rajmani / Matsumasa Masuda）</td>
+        <td class="ak">主权利差小幅收紧</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>Barclays 报亚洲主权/准主权交易日非常清淡，主权现金价格大体不变、利差收紧 1-2bp。</div>
+        <div class="row"><span class="b">观点</span>主权板块整体走稳。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "Asia Sovs/Quasi: Very quiet session with cash prices in sovs broadly unch and spreads 1-2bp tighter."<span class="srcf">来源：02_Barclays_FWBarclaysAsianCreditTradingCommentaryEOD21stDece.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">印尼 Indon 短端 · global 卖出、轮动至本土持续买盘<span class="bond">Indon front end · two-way</span><span class="istag">global 卖出 → 本土 relentless bid</span></td>
+        <td class="lv">印尼短端见双向交易，全球账户卖出并轮动至持续的本土买盘</td>
+        <td class="fl">global 账户卖出，资金轮动至本土买盘</td>
+        <td class="rv">——</td>
+        <td class="cr">——</td>
+        <td class="bk">Barclays（主权/CDS 交易台 · Anand Rajmani / Matsumasa Masuda）</td>
+        <td class="ak">印尼短端双向、本土买盘承接</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>Barclays 报印尼（Indon）短端出现双向交易，全球账户的卖出被持续的本土买盘承接。</div>
+        <div class="row"><span class="b">观点</span>印尼短端全球账户减仓、本地需求承接。</div>
+        <div class="row"><span class="b">情绪底色</span>两向</div>
+        <div class="ev"><i>原文证据</i> "Seeing some two-way in the front end of Indon with selling from global accounts that's rotating into the relentless local bid."<span class="srcf">来源：02_Barclays_FWBarclaysAsianCreditTradingCommentaryEOD21stDece.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">斯里兰卡 SRILAN · <b>+0.125-0.25pt</b>、长端 MLBs 有需求<span class="bond">SRILAN · +0.125-0.25pt</span><span class="istag">长端 MLBs 有需求</span></td>
+        <td class="lv">FRONTIER 市场中 SRILAN 标记上涨约 0.125-0.25pt，长端 MLBs 获得部分需求</td>
+        <td class="fl">长端 MLBs 有需求</td>
+        <td class="rv">——</td>
+        <td class="cr">——</td>
+        <td class="bk">Barclays（主权/CDS 交易台 · Anand Rajmani / Matsumasa Masuda）</td>
+        <td class="ak">斯里兰卡 frontier 走强</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>Barclays 报 frontier 市场中 SRILAN 标记上涨约 0.125-0.25pt，长端 MLBs 出现一定需求。</div>
+        <div class="row"><span class="b">观点</span>斯里兰卡长端债券获需求支持。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "Frontiers saw SRILAN marked ~0.125-0.25pt higher with some demand for the longer dated MLBs."<span class="srcf">来源：02_Barclays_FWBarclaysAsianCreditTradingCommentaryEOD21stDece.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+<!-- ============ GS Research · US Daily 2026 回顾（经济增长与政策） ============ -->
+<section>
+  <div class="sec-head"><h2>GS Research · US Daily 2026 回顾（经济增长与政策）</h2><span class="n">2 行</span><span class="src">00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">US Daily 2026 回顾 · GDP 增长超预期、<b>商业投资最强 / 地产最弱</b><span class="bond">US Daily · GDP / business investment / housing / labor</span><span class="istag">2026 回顾：10 个问题</span></td>
+        <td class="lv">GDP 增长超市场预期，商业投资再次成为经济最强部分、地产再次最弱；就业市场表现好于预期，AI 相关失业有限</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">——</td>
+        <td class="bk">GS Research（US Daily：A Retrospective on 10 Questions for 2026）</td>
+        <td class="ak">增长与就业均好于预期</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 美国经济团队回顾 2026 年 10 个高频问题：GDP 增长超出市场预期，商业投资再次成为经济最强部分、地产再次最弱（符合 GS 预期）；就业市场表现略好于 GS 预期，部分因为 AI 相关失业仍有限。</div>
+        <div class="row"><span class="b">观点</span>增长结构由商业投资驱动，AI 对就业冲击可控。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "GDP growth beat consensus expectations, with business investment once again the strongest part of the economy and housing again the weakest, in line with our expectations. The labor market performed somewhat better than we expected, in part because AI-related job losses remained modest."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">US Daily 2026 回顾 · 减税支持、<b>无大选前财政刺激</b>、关税温和下降<span class="bond">US Daily · tax cuts / no pre-election fiscal stimulus / tariffs / oil</span><span class="istag">政策影响小于预期</span></td>
+        <td class="lv">去年通过的减税支撑经济；除此之外政策影响小于预期：无大选前财政刺激、最高法裁决后关税税率温和下降而非进一步上升、伊朗战争初期油价飙升对消费影响有限</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">伊朗战争初期油价飙升（对消费影响意外有限）</td>
+        <td class="bk">GS Research（US Daily：A Retrospective on 10 Questions for 2026）</td>
+        <td class="ak">政策与油价冲击均小于预期</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 指经济受益于去年通过的减税，但除此之外政策影响小于许多人的预期：没有大选前的财政刺激，关税税率在最高法院裁决后温和下降而非进一步上升，伊朗战争开始时的油价飙升对消费者支出的影响也意外有限。</div>
+        <div class="row"><span class="b">观点</span>政策与油价对 2026 消费的拖累弱于预期。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "The economy benefited from the tax cuts passed last year, but otherwise policy had less impact than many expected: there was no pre-election fiscal stimulus, tariff rates fell moderately after the Supreme Court ruling rather than rising further, and the spike in oil prices at the start of the Iran war had a surprisingly limited impact on consumer spending."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+<!-- ============ GS Research · CHINA MATTERS 中国内需战略（5 大政策优先项） ============ -->
+<section>
+  <div class="sec-head"><h2>GS Research · CHINA MATTERS 中国内需战略（5 大政策优先项）</h2><span class="n">5 行</span><span class="src">00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">CHINA MATTERS · <b>股市稳定</b>成为政策重点<span class="bond">China Matters · equity market stabilization</span><span class="istag">政策日益关注股市表现</span></td>
+        <td class="lv">近期政策沟通显示领导层日益关注股市表现，这对中国科技企业融资很重要</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">支持科技企业融资</td>
+        <td class="bk">GS Research（CHINA MATTERS：The Strategic Importance of Domestic Demand）</td>
+        <td class="ak">股市稳定关系科技融资</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 中国经济学家在 China Matters 中指出，近期政策沟通显示领导层日益关注股市表现，这对为中国科技公司融资十分重要。</div>
+        <div class="row"><span class="b">观点</span>股市表现被赋予为科技产业融资的战略意义。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "Equity market stabilization: Recent policy communications show that the leadership is increasingly focused on equity market performance, which is important for funding China’s tech companies."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">CHINA MATTERS · 人民币国际化成 <b>PBOC 首要任务</b><span class="bond">China Matters · RMB internationalization</span><span class="istag">PBOC 首要任务</span></td>
+        <td class="lv">中美紧张背景下，人民币国际化已成为 PBOC 的首要任务，以降低中国对美元体系的脆弱性</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">中美紧张关系</td>
+        <td class="bk">GS Research（CHINA MATTERS：The Strategic Importance of Domestic Demand）</td>
+        <td class="ak">人民币国际化升至 PBOC 首要任务</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 指在中美紧张关系下，人民币国际化已成为 PBOC 的首要任务，以减少中国对美元体系的脆弱性。</div>
+        <div class="row"><span class="b">观点</span>去美元依赖是人民币国际化的政策动因。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "RMB internationalization: Amid US-China tensions, RMB internationalization has become the PBOC’s top priority to reduce China’s vulnerability to the Dollar system."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">CHINA MATTERS · 十五五规划聚焦 <b>高技术制造</b><span class="bond">China Matters · 15th Five-Year Plan high-tech</span><span class="istag">十五五规划推进高技术发展</span></td>
+        <td class="lv">十五五规划显示政府发展高技术制造业的决心</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">十五五规划（15th Five-Year Plan）</td>
+        <td class="bk">GS Research（CHINA MATTERS：The Strategic Importance of Domestic Demand）</td>
+        <td class="ak">高技术制造仍是规划核心</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 指十五五规划展示了政府发展高技术制造业的决心。</div>
+        <div class="row"><span class="b">观点</span>高技术制造是五年规划的政策重点。</div>
+        <div class="row"><span class="b">情绪底色</span>偏多</div>
+        <div class="ev"><i>原文证据</i> "Advancing high-tech development: The 15th Five-Year Plan demonstrates the government’s determination to develop high-tech manufacturing."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">CHINA MATTERS · 贸易紧张持续 · 出口 <b>+40%</b> vs 进口基本持平<span class="bond">China Matters · trade tensions, exports +40% vs flat imports</span><span class="istag">过去五年出口量增约 40%、进口量几乎不变</span></td>
+        <td class="lv">过去五年中国出口量增长约 40%，而进口量几乎未变</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">贸易紧张预计持续</td>
+        <td class="bk">GS Research（CHINA MATTERS：The Strategic Importance of Domestic Demand）</td>
+        <td class="ak">贸易紧张预计延续</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 指管理贸易紧张是政策重点：过去五年中国出口量累计增长约 40%，而进口量几乎没有变化。</div>
+        <div class="row"><span class="b">观点</span>出口与进口的显著分化是贸易摩擦的背景。</div>
+        <div class="row"><span class="b">情绪底色</span>两向</div>
+        <div class="ev"><i>原文证据</i> "Managing trade tensions: Over the past five years, China’s export volume has climbed approximately 40% while import volume has barely changed."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">CHINA MATTERS · 人口下降 / 债务 / 青年失业 <b>中期挑战</b><span class="bond">China Matters · demographics / debt / youth unemployment</span><span class="istag">避免地缘误判</span></td>
+        <td class="lv">人口下降、债务攀升与青年失业高企常被外资分析师用于评估中国经济</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">人口、债务与青年失业等中期挑战</td>
+        <td class="bk">GS Research（CHINA MATTERS：The Strategic Importance of Domestic Demand）</td>
+        <td class="ak">中期结构性挑战仍在</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 指为避免地缘误判，需关注人口下降、债务攀升与青年失业高企——这些常被外国分析师用于评估中国经济。</div>
+        <div class="row"><span class="b">观点</span>人口、债务和青年就业仍是中期挑战。</div>
+        <div class="row"><span class="b">情绪底色</span>两向</div>
+        <div class="ev"><i>原文证据</i> "Avoiding geopolitical miscalculations: China’s falling population, mounting debt, and elevated youth unemployment have often been cited by foreign analysts when assessing its economy."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+<!-- ============ 隔夜新闻与地缘 · 芯片限制 / 波斯湾（GS） ============ -->
+<section>
+  <div class="sec-head"><h2>隔夜新闻与地缘 · 芯片限制 / 波斯湾（GS）</h2><span class="n">3 行</span><span class="src">00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">美国国会 · <b>AI 芯片限制法案通过</b>（Nvidia 丑闻后）<span class="bond">US Congress · AI chip curbs passed</span><span class="istag">回应 Nvidia 丑闻</span></td>
+        <td class="lv">美国国会在 Nvidia 丑闻后通过 AI 芯片限制措施</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">Nvidia 丑闻后的立法反应</td>
+        <td class="bk">GS（Key Overnight News / Asia Macro 交易台）</td>
+        <td class="ak">芯片出口/限制政策风险上升</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 隔夜新闻头条第 1 条：美国国会在 Nvidia 丑闻后通过了 AI 芯片限制措施（Bloomberg 报道）。</div>
+        <div class="row"><span class="b">观点</span>美国对 AI 芯片的立法限制趋严。</div>
+        <div class="row"><span class="b">情绪底色</span>偏空</div>
+        <div class="ev"><i>原文证据</i> "AI Chip Curbs Passed by Congress in Wake of Nvidia Scandal"<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">欧盟 · 对美国芯片限制投票表示 <b>沮丧、将寻求缓解</b><span class="bond">EU · dismay over US chip curb vote, vows to seek relief</span><span class="istag">欧盟或将寻求豁免/缓解</span></td>
+        <td class="lv">欧盟对美国 AI 芯片限制投票表示沮丧，并誓言寻求缓解</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">美国芯片限制投票引发欧盟反应</td>
+        <td class="bk">GS（Key Overnight News / Asia Macro 交易台）</td>
+        <td class="ak">欧盟将寻求缓解措施</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 隔夜新闻头条第 2 条：欧盟对美国芯片限制投票表示沮丧，并誓言寻求缓解（Bloomberg 报道）。</div>
+        <div class="row"><span class="b">观点</span>美欧在芯片限制上出现摩擦。</div>
+        <div class="row"><span class="b">情绪底色</span>两向</div>
+        <div class="ev"><i>原文证据</i> "EU Expresses Dismay Over US Chip Curb Vote, Vows to Seeks Relief"<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">地缘 · 波斯湾局势 · IRGC 称将突破美海军封锁、以色列搁置打击计划<span class="bond">Iran IRGC blockade threat / Israel strike plan cancelled</span><span class="istag">波斯湾航运与能源设施遇袭</span></td>
+        <td class="lv">伊朗 IRGC 称将很快突破美国海军封锁；以色列前总理 Netanyahu 曾下令准备对伊朗大规模单边打击，新政府就职后取消了该计划</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">波斯湾航运与能源基础设施袭击升级</td>
+        <td class="bk">GS（Key Overnight News / Asia Macro 交易台）</td>
+        <td class="ak">能源与地缘风险溢价仍在</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 报波斯湾航运与能源设施遇袭升级推动能源价格上涨；伊朗 IRGC 称将很快突破美国海军封锁，前以色列总理 Netanyahu 表示曾在 Eisenkot 宣誓就职前下令军方准备对伊朗的大规模单边打击，但新政府就职后取消了该打击。</div>
+        <div class="row"><span class="b">观点</span>地缘冲突风险继续影响能源价格。</div>
+        <div class="row"><span class="b">情绪底色</span>两向</div>
+        <div class="ev"><i>原文证据</i> "Iran’s IRGC said it will soon break the US naval blockade, whilst former Israeli PM Netanyahu said he ordered the military to prepare for a massive unilateral strike against Iran on the eve of Eisenkot’s swearing-in but the new government cancelled the strike upon taking office."<span class="srcf">来源：00_Goldman_Sachs_FWGSAsiaMacroGlobalMarketRecapUSDailyARetrosp.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+<!-- ============ 其他 · GS 交易通知邮件（非行情内容） ============ -->
+<section>
+  <div class="sec-head"><h2>其他 · GS 交易通知邮件（非行情内容）</h2><span class="n">1 行</span><span class="src">03_Goldman_Sachs_GoldmanSachsNotificationofTradeDetailsYouhaveBought.txt</span></div>
+  <table class="tbl">
+    <thead><tr><th>Name / Bond</th><th>Market Level</th><th>Flow</th><th>Relative Value</th><th>Catalyst / Risk</th><th>券商信息</th><th>Desk Takeaway / Action</th></tr></thead>
+    <tbody>
+      <tr class="main" onclick="tg(this)">
+        <td class="nm">GS 交易通知 · 客户买入交易明细（见附件）<span class="bond">GS trade notification · 附件交易明细</span><span class="istag">仅通知、无行情内容</span></td>
+        <td class="lv">GS 发送交易通知邮件，告知客户买入交易明细在附件中</td>
+        <td class="fl">——</td>
+        <td class="rv">——</td>
+        <td class="cr">——</td>
+        <td class="bk">GS（Key Overnight News / Asia Macro 交易台）</td>
+        <td class="ak">仅交易通知，正文无行情数据</td>
+      </tr>
+      <tr class="det"><td colspan="7">
+        <h4>券商详情</h4>
+        <div class="row"><span class="b">事实</span>GS 发送标题为 Notification of Trade Details You have Bought 的自动邮件，正文仅提示交易通知在附件中，正文不含任何市场行情、价格或标的细节。</div>
+        <div class="row"><span class="b">观点</span>非行情类通知邮件，无可用交易观点或数据。</div>
+        <div class="row"><span class="b">情绪底色</span>两向</div>
+        <div class="ev"><i>原文证据</i> "Please find the trade notification attached."<span class="srcf">来源：03_Goldman_Sachs_GoldmanSachsNotificationofTradeDetailsYouhaveBought.txt</span></div>
+      </td></tr>
+    </tbody>
+  </table>
+</section>
+</div>
+
 <script>
 function tg(r){
   var d=r.nextElementSibling;
   if(d&&d.classList.contains('det')){d.classList.toggle('open');r.classList.toggle('open');}
 }
-var DAYINFO = {'2026-08-18': {'w': 'Tuesday · 周二', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-08-19': {'w': 'Wednesday · 周三', 's': '数据源：9 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-08-20': {'w': 'Thursday · 周四', 's': '数据源：13 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-08-21': {'w': 'Friday · 周五', 's': '数据源：8 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-08-24': {'w': 'Monday · 周一', 's': '数据源：2 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-08-25': {'w': 'Tuesday · 周二', 's': '数据源：8 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-08-26': {'w': 'Wednesday · 周三', 's': '数据源：13 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-08-27': {'w': 'Thursday · 周四', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-08-28': {'w': 'Friday · 周五', 's': '数据源：7 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-08-31': {'w': 'Monday · 周一', 's': '数据源：2 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-01': {'w': 'Tuesday · 周二', 's': '数据源：11 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-02': {'w': 'Wednesday · 周三', 's': '数据源：12 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-03': {'w': 'Thursday · 周四', 's': '数据源：11 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-04': {'w': 'Friday · 周五', 's': '数据源：8 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-07': {'w': 'Monday · 周一', 's': '数据源：4 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-08': {'w': 'Tuesday · 周二', 's': '数据源：7 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-09': {'w': 'Wednesday · 周三', 's': '数据源：12 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-10': {'w': 'Thursday · 周四', 's': '数据源：9 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-11': {'w': 'Friday · 周五', 's': '数据源：12 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-14': {'w': 'Monday · 周一', 's': '数据源：5 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-15': {'w': 'Tuesday · 周二', 's': '数据源：11 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-16': {'w': 'Wednesday · 周三', 's': '数据源：13 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-17': {'w': 'Thursday · 周四', 's': '数据源：9 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-18': {'w': 'Friday · 周五', 's': '数据源：8 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-21': {'w': 'Monday · 周一', 's': '数据源：3 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-22': {'w': 'Tuesday · 周二', 's': '数据源：7 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-23': {'w': 'Wednesday · 周三', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-24': {'w': 'Thu · 周四', 's': '数据源：9 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-25': {'w': 'Fri · 周五', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-28': {'w': 'Mon · 周一', 's': '数据源：5 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-29': {'w': 'Tue · 周二', 's': '数据源：9 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-30': {'w': 'Wed · 周三', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-01': {'w': 'Thu · 周四', 's': '数据源：5 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-02': {'w': 'Fri · 周五', 's': '数据源：7 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-05': {'w': 'Mon · 周一', 's': '数据源：2 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-06': {'w': 'Tue · 周二', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-07': {'w': 'Wed · 周三', 's': '数据源：7 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-08': {'w': 'Thu · 周四', 's': '数据源：12 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-09': {'w': 'Friday · 周五', 's': '数据源：9 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-14': {'w': 'Wed · 周三', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-15': {'w': 'Thu · 周四', 's': '数据源：11 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-16': {'w': 'Fri · 周五', 's': '数据源：12 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-20': {'w': 'Tue · 周二', 's': '数据源：9 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-21': {'w': 'Wed · 周三', 's': '数据源：8 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-22': {'w': 'Thu · 周四', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-23': {'w': 'Fri · 周五', 's': '数据源：13 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-26': {'w': 'Mon · 周一', 's': '数据源：5 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-27': {'w': 'Tue · 周二', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-28': {'w': 'Wed · 周三', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-29': {'w': 'Thu · 周四', 's': '数据源：14 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-30': {'w': 'Fri · 周五', 's': '数据源：13 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-02': {'w': 'Mon · 周一', 's': '数据源：4 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-03': {'w': 'Tue · 周二', 's': '数据源：12 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-04': {'w': 'Wed · 周三', 's': '数据源：12 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-05': {'w': 'Thu · 周四', 's': '数据源：15 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-06': {'w': 'Fri · 周五', 's': '数据源：8 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-09': {'w': 'Mon · 周一', 's': '数据源：4 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-10': {'w': 'Tue · 周二', 's': '数据源：7 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-11': {'w': 'Wed · 周三', 's': '数据源：12 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-12': {'w': 'Thu · 周四', 's': '数据源：7 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-13': {'w': 'Fri · 周五', 's': '数据源：2 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-16': {'w': 'Mon · 周一', 's': '数据源：3 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-17': {'w': 'Tue · 周二', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-18': {'w': 'Wed · 周三', 's': '数据源：6 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-20': {'w': 'Fri · 周五', 's': '数据源：5 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-23': {'w': 'Mon · 周一', 's': '数据源：2 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-24': {'w': 'Tue · 周二', 's': '数据源：5 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-30': {'w': 'Mon · 周一', 's': '数据源：4 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-07': {'w': 'Mon · 周一', 's': '数据源：3 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-08': {'w': 'Tue · 周二', 's': '数据源：9 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-09': {'w': 'Wed · 周三', 's': '数据源：6 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-10': {'w': 'Thu · 周四', 's': '数据源：8 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-11': {'w': 'Fri · 周五', 's': '数据源：4 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-14': {'w': 'Mon · 周一', 's': '数据源：1 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-15': {'w': 'Tue · 周二', 's': '数据源：5 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-16': {'w': 'Wed · 周三', 's': '数据源：5 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-17': {'w': 'Thu · 周四', 's': '数据源：4 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-18': {'w': 'Fri · 周五', 's': '数据源：3 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}};
+var DAYINFO = {'2026-08-18': {'w': 'Tuesday · 周二', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-08-19': {'w': 'Wednesday · 周三', 's': '数据源：9 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-08-20': {'w': 'Thursday · 周四', 's': '数据源：13 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-08-21': {'w': 'Friday · 周五', 's': '数据源：8 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-08-24': {'w': 'Monday · 周一', 's': '数据源：2 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-08-25': {'w': 'Tuesday · 周二', 's': '数据源：8 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-08-26': {'w': 'Wednesday · 周三', 's': '数据源：13 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-08-27': {'w': 'Thursday · 周四', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-08-28': {'w': 'Friday · 周五', 's': '数据源：7 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-08-31': {'w': 'Monday · 周一', 's': '数据源：2 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-01': {'w': 'Tuesday · 周二', 's': '数据源：11 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-02': {'w': 'Wednesday · 周三', 's': '数据源：12 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-03': {'w': 'Thursday · 周四', 's': '数据源：11 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-04': {'w': 'Friday · 周五', 's': '数据源：8 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-07': {'w': 'Monday · 周一', 's': '数据源：4 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-08': {'w': 'Tuesday · 周二', 's': '数据源：7 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-09': {'w': 'Wednesday · 周三', 's': '数据源：12 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-10': {'w': 'Thursday · 周四', 's': '数据源：9 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-11': {'w': 'Friday · 周五', 's': '数据源：12 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-14': {'w': 'Monday · 周一', 's': '数据源：5 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-15': {'w': 'Tuesday · 周二', 's': '数据源：11 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-16': {'w': 'Wednesday · 周三', 's': '数据源：13 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-17': {'w': 'Thursday · 周四', 's': '数据源：9 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-18': {'w': 'Friday · 周五', 's': '数据源：8 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-21': {'w': 'Monday · 周一', 's': '数据源：3 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-22': {'w': 'Tuesday · 周二', 's': '数据源：7 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-23': {'w': 'Wednesday · 周三', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-24': {'w': 'Thu · 周四', 's': '数据源：9 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-25': {'w': 'Fri · 周五', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-28': {'w': 'Mon · 周一', 's': '数据源：5 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-29': {'w': 'Tue · 周二', 's': '数据源：9 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-09-30': {'w': 'Wed · 周三', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-01': {'w': 'Thu · 周四', 's': '数据源：5 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-02': {'w': 'Fri · 周五', 's': '数据源：7 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-05': {'w': 'Mon · 周一', 's': '数据源：2 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-06': {'w': 'Tue · 周二', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-07': {'w': 'Wed · 周三', 's': '数据源：7 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-08': {'w': 'Thu · 周四', 's': '数据源：12 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-09': {'w': 'Friday · 周五', 's': '数据源：9 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-14': {'w': 'Wed · 周三', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-15': {'w': 'Thu · 周四', 's': '数据源：11 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-16': {'w': 'Fri · 周五', 's': '数据源：12 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-20': {'w': 'Tue · 周二', 's': '数据源：9 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-21': {'w': 'Wed · 周三', 's': '数据源：8 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-22': {'w': 'Thu · 周四', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-23': {'w': 'Fri · 周五', 's': '数据源：13 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-26': {'w': 'Mon · 周一', 's': '数据源：5 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-27': {'w': 'Tue · 周二', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-28': {'w': 'Wed · 周三', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-29': {'w': 'Thu · 周四', 's': '数据源：14 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-10-30': {'w': 'Fri · 周五', 's': '数据源：13 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-02': {'w': 'Mon · 周一', 's': '数据源：4 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-03': {'w': 'Tue · 周二', 's': '数据源：12 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-04': {'w': 'Wed · 周三', 's': '数据源：12 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-05': {'w': 'Thu · 周四', 's': '数据源：15 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-06': {'w': 'Fri · 周五', 's': '数据源：8 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-09': {'w': 'Mon · 周一', 's': '数据源：4 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-10': {'w': 'Tue · 周二', 's': '数据源：7 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-11': {'w': 'Wed · 周三', 's': '数据源：12 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-12': {'w': 'Thu · 周四', 's': '数据源：7 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-13': {'w': 'Fri · 周五', 's': '数据源：2 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-16': {'w': 'Mon · 周一', 's': '数据源：3 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-17': {'w': 'Tue · 周二', 's': '数据源：10 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-18': {'w': 'Wed · 周三', 's': '数据源：6 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-20': {'w': 'Fri · 周五', 's': '数据源：5 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-23': {'w': 'Mon · 周一', 's': '数据源：2 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-24': {'w': 'Tue · 周二', 's': '数据源：5 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-11-30': {'w': 'Mon · 周一', 's': '数据源：4 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-07': {'w': 'Mon · 周一', 's': '数据源：3 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-08': {'w': 'Tue · 周二', 's': '数据源：9 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-09': {'w': 'Wed · 周三', 's': '数据源：6 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-10': {'w': 'Thu · 周四', 's': '数据源：8 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-11': {'w': 'Fri · 周五', 's': '数据源：4 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-14': {'w': 'Mon · 周一', 's': '数据源：1 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-15': {'w': 'Tue · 周二', 's': '数据源：5 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-16': {'w': 'Wed · 周三', 's': '数据源：5 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-17': {'w': 'Thu · 周四', 's': '数据源：4 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-18': {'w': 'Fri · 周五', 's': '数据源：3 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}, '2026-12-22': {'w': 'Tue · 周二', 's': '数据源：4 封交易台邮件（Recap / Commentary / EOD）· 分类按标的动态识别 · 点击行展开券商详情'}};
 function showDay(d){
   var days=document.querySelectorAll('.day');
   for(var i=0;i<days.length;i++){days[i].classList.toggle('active', days[i].id==='day-'+d);}
